@@ -1,4 +1,4 @@
-# # Welcome to the GPA-calculator-for-Saint-George-School wiki!
+# Welcome to the GPA-calculator-for-Saint-George-School wiki!
 
 ### This web extension was designed by aspiring programmer and Saint George School student _Baldwin Huang_. See more here: [https://www.theaustenwiki.org/about/baldwinhuang](https://www.theaustenwiki.org/about/baldwinhuang)
 
